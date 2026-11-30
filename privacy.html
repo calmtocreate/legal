@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy | Calm to Create™</title>
+  <meta name="description" content="How Calm to Create™ collects, uses and protects your information." />
+  <meta name="theme-color" content="#f8f6f4" />
+  <meta name="color-scheme" content="light" />
+  <link rel="canonical" href="https://calmtocreate.github.io/legal/privacy.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23bfcac3'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%233f3f3f'%3EC%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --sage: #bfcac3; --taupe: #d6c8b8; --peach: #e0b7a3;
+      --charcoal: #3f3f3f; --ivory: #f8f6f4; --white: #ffffff;
+      --soft-sage: #edf1ee; --deep-sage: #5f7368;
+      --border: rgba(63, 63, 63, 0.14);
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+    body {
+      margin: 0; font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.7;
+      color: var(--charcoal); background: var(--ivory);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--charcoal); text-underline-offset: 3px; }
+    a:hover { color: var(--deep-sage); }
+    h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; line-height: 1.2; text-wrap: balance; }
+    h1 { font-size: clamp(2.1rem, 5vw, 3.2rem); margin: 0 0 0.75rem; letter-spacing: -0.02em; }
+    h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); margin: 2.75rem 0 0.75rem; scroll-margin-top: 1.5rem; }
+    h3 { font-size: 1.2rem; margin: 1.75rem 0 0.5rem; }
+    p, li { text-wrap: pretty; }
+    ul { padding-left: 1.3rem; }
+    li { margin-bottom: 0.45rem; }
+    .container { width: min(92%, 760px); margin: 0 auto; }
+    .skip-link {
+      position: absolute; left: 1rem; top: -4rem; padding: 0.6rem 1rem;
+      background: var(--charcoal); color: var(--white); border-radius: 0.5rem; z-index: 10; text-decoration: none;
+    }
+    .skip-link:focus { top: 1rem; color: var(--white); }
+    :focus-visible { outline: 2px solid var(--deep-sage); outline-offset: 3px; }
+    header { border-bottom: 1px solid var(--border); background: var(--ivory); }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 0.75rem 0; }
+    .brand { font-family: var(--font-serif); font-size: 1.15rem; letter-spacing: 0.04em; text-decoration: none; }
+    .nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; margin: 0; padding: 0; font-size: 0.95rem; }
+    .nav li { margin: 0; }
+    .nav a[aria-current="page"] { font-weight: 700; text-decoration-thickness: 2px; }
+    main { padding: 3.5rem 0 4.5rem; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.78rem; font-weight: 700; margin: 0 0 0.75rem; }
+    .updated { color: #555555; font-size: 0.95rem; margin-bottom: 2rem; }
+    .summary {
+      background: var(--soft-sage); border: 1px solid var(--border); border-radius: 1.25rem;
+      padding: 1.4rem 1.6rem; margin: 1.5rem 0 2rem;
+    }
+    .summary h2 { margin-top: 0; font-size: 1.3rem; }
+    .summary ul { margin-bottom: 0; }
+    .toc { border-left: 3px solid var(--sage); padding-left: 1.2rem; margin: 0 0 2rem; }
+    .toc ol { margin: 0.25rem 0 0; padding-left: 1.2rem; }
+    .toc li { margin-bottom: 0.2rem; }
+    .cards { display: grid; gap: 1rem; margin: 2rem 0; padding: 0; list-style: none; }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: 1.25rem; padding: 1.4rem 1.6rem; margin: 0; }
+    .card h2 { margin: 0 0 0.35rem; font-size: 1.35rem; }
+    .card p { margin: 0; }
+    .contact-box { background: var(--white); border: 1px solid var(--border); border-radius: 1.25rem; padding: 1.4rem 1.6rem; margin-top: 2.5rem; }
+    .contact-box h2 { margin-top: 0; }
+    footer { background: #333333; color: rgba(255, 255, 255, 0.85); padding: 2.25rem 0; font-size: 0.9rem; }
+    footer a { color: var(--white); }
+    footer a:hover { color: var(--sage); }
+    .footer-grid { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .footer-grid ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; margin: 0; padding: 0; }
+    .footer-grid li { margin: 0; }
+    @media print {
+      header nav, footer, .skip-link { display: none; }
+      body { background: #fff; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./">Calm to Create™ Policies</a>
+      <nav aria-label="Policies">
+        <ul>
+          <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="container">
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>How we handle your information</h1>
+      <p class="updated">Effective and last updated: November 30, 2026</p>
+
+      <p>This policy explains what information Calm to Create™ ("we," "us") collects, how we use it, and the choices you have. It covers the websites, guides, quizzes and browser-based apps we publish under the names <strong>Calm to Create™</strong>, <strong>Calm to Create™ Studio</strong>, <strong>Faceless with Alicia</strong> and <strong>Alicia Builds Online</strong>. That includes pages at calmtocreate.github.io, our pages on netlify.app addresses, and our shop at calmtocreate.com. In this policy we call all of these "our sites."</p>
+
+      <section class="summary" aria-labelledby="short-version">
+        <h2 id="short-version">The short version</h2>
+        <ul>
+          <li>You can read most of our pages without giving us any personal information.</li>
+          <li>When you buy something or sign up for a free resource, the platforms we use (Beacons and Systeme.io) collect your name, email address and what's needed to complete the purchase.</li>
+          <li>Our apps and quizzes save your answers and plans in your own browser. We can't see that information.</li>
+          <li>We don't sell your personal information.</li>
+        </ul>
+      </section>
+
+      <nav class="toc" aria-labelledby="toc-heading">
+        <strong id="toc-heading">On this page</strong>
+        <ol>
+          <li><a href="#give">Information you give us</a></li>
+          <li><a href="#automatic">Information collected automatically</a></li>
+          <li><a href="#browser">Information saved in your browser</a></li>
+          <li><a href="#cookies">Cookies and affiliate links</a></li>
+          <li><a href="#use">How we use information</a></li>
+          <li><a href="#share">Who we share it with</a></li>
+          <li><a href="#keep">How long we keep it</a></li>
+          <li><a href="#rights">Your choices and rights</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#children">Children</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="give">1. Information you give us</h2>
+      <ul>
+        <li><strong>Sign-ups.</strong> When you request a free resource or join our email list, you give us your name and email address.</li>
+        <li><strong>Purchases.</strong> When you buy a product, you give your name, email address and payment details at checkout. Payments are handled by Beacons and its payment processors. We don't see or store your full card number.</li>
+        <li><strong>Messages.</strong> If you email us, we receive your email address and whatever you choose to write.</li>
+        <li><strong>Quiz and app answers.</strong> Answers you type or select in our quizzes and apps stay in your browser (see section 3). They are not sent to us unless you choose to send them, for example by emailing a result to us.</li>
+      </ul>
+
+      <h2 id="automatic">2. Information collected automatically</h2>
+      <ul>
+        <li><strong>Hosting providers.</strong> Our sites are hosted by GitHub Pages and Netlify. Like most web hosts, they automatically record technical details such as your IP address, browser type and the pages you request. They use this to deliver pages and protect against abuse.</li>
+        <li><strong>Fonts.</strong> Some pages load fonts from Google Fonts. To deliver the font, Google receives your IP address and browser details.</li>
+        <li><strong>Our platforms.</strong> Beacons and Systeme.io may record visits to their pages and whether our emails are opened or links are clicked. We use these reports to see which resources are helpful.</li>
+        <li><strong>No analytics on our own pages.</strong> We do not currently add analytics, advertising pixels or tracking scripts to the pages we host on GitHub Pages or Netlify. If that changes, we will update this policy first.</li>
+      </ul>
+
+      <h2 id="browser">3. Information saved in your browser</h2>
+      <p>Some of our apps, such as The Quiet Content Rhythm™, save your plans, preferences and access status using your browser's local storage. This information:</p>
+      <ul>
+        <li>stays on your device, in the browser you used;</li>
+        <li>is not sent to us, and we can't see, change or recover it;</li>
+        <li>does not sync between devices or browsers;</li>
+        <li>is removed if you clear your browser's site data or use the app's option to clear saved data.</li>
+      </ul>
+      <p>Please don't enter passwords, account numbers or other sensitive personal information into our apps. To keep your work, use the app's export or print options.</p>
+
+      <h2 id="cookies">4. Cookies and affiliate links</h2>
+      <p>The pages we host don't set advertising cookies. Beacons, Systeme.io and other platforms we use may set their own cookies, as described in their own privacy policies.</p>
+      <p>Some of our pages include affiliate links. When you click one, the other company may set a cookie so it can credit us if you buy. That company's privacy policy applies once you're on its site.</p>
+
+      <h2 id="use">5. How we use information</h2>
+      <ul>
+        <li>To deliver the products and free resources you ask for.</li>
+        <li>To send you the emails you signed up for. Every email includes an unsubscribe link.</li>
+        <li>To answer your questions and help with access problems.</li>
+        <li>To keep our sites secure and working.</li>
+        <li>To understand, in general terms, which resources are useful.</li>
+        <li>To keep records and meet legal and tax obligations.</li>
+      </ul>
+
+      <h2 id="share">6. Who we share it with</h2>
+      <p>We share information only with services that help us run the business, and only as needed for them to do their part:</p>
+      <ul>
+        <li><strong>Beacons</strong>: our storefront, checkout and some email delivery.</li>
+        <li><strong>Systeme.io</strong>: sign-up forms and email sequences.</li>
+        <li><strong>Payment processors</strong> used by Beacons, to process payments.</li>
+        <li><strong>GitHub and Netlify</strong>: website hosting.</li>
+        <li><strong>Google Fonts</strong>: font delivery on some pages.</li>
+        <li><strong>Our email provider</strong>: for messages sent to and from alicia@calmtocreate.com.</li>
+      </ul>
+      <p>We may also share information if the law requires it, to protect our rights or someone's safety, or as part of selling or transferring the business.</p>
+      <p><strong>We do not sell your personal information, and we do not share it for targeted advertising.</strong></p>
+
+      <h2 id="keep">7. How long we keep it</h2>
+      <ul>
+        <li>Email list information: until you unsubscribe or ask us to delete it.</li>
+        <li>Purchase records: as long as needed for accounting, tax and legal purposes.</li>
+        <li>Support emails: as long as needed to help you and keep a record of the conversation.</li>
+      </ul>
+
+      <h2 id="rights">8. Your choices and rights</h2>
+      <p>You can unsubscribe from our emails at any time using the link at the bottom of any email.</p>
+      <p>Depending on where you live, including Texas, other U.S. states, the UK and the EU, you may have the right to:</p>
+      <ul>
+        <li>ask what personal information we have about you and get a copy;</li>
+        <li>ask us to correct it;</li>
+        <li>ask us to delete it;</li>
+        <li>opt out of the sale of personal information or targeted advertising (we don't do either).</li>
+      </ul>
+      <p>To make a request, email <a href="mailto:alicia@calmtocreate.com">alicia@calmtocreate.com</a> from the address you used with us. We may ask a question to confirm it's you. We will respond within 45 days. If we need more time, we'll tell you why.</p>
+      <p><strong>Appeals.</strong> If we decline your request, you can appeal by replying with "Appeal" in the subject line. We will respond to an appeal within 60 days. If you're still not satisfied, you can contact your state attorney general. Texas residents can contact the Texas Attorney General's office.</p>
+      <p>We will not treat you differently for using any of these rights.</p>
+
+      <h2 id="security">9. Security</h2>
+      <p>Our sites use HTTPS, and we limit what information we collect in the first place. No website or email system is completely secure, though. Access codes for our apps are meant to keep the product for buyers. They are not a secure account system, so please don't store sensitive information in our apps.</p>
+
+      <h2 id="children">10. Children</h2>
+      <p>Our sites are made for adults and are not directed to children under 13. We don't knowingly collect personal information from children. If you believe a child has given us information, email us and we will delete it.</p>
+
+      <h2 id="changes">11. Changes to this policy</h2>
+      <p>We may update this policy as our business or the law changes. When we do, we'll change the date at the top of this page. Our business is based in the United States, and information is processed there.</p>
+      <section class="contact-box" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Questions or requests</h2>
+        <p>Email <a href="mailto:alicia@calmtocreate.com">alicia@calmtocreate.com</a>. A real person reads every message.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>© <span id="year">2026</span> Calm to Create™</div>
+      <ul aria-label="More links">
+        <li><a href="https://calmtocreate.com">calmtocreate.com</a></li>
+        <li><a href="mailto:alicia@calmtocreate.com">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
